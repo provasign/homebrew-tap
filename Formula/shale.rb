@@ -5,21 +5,21 @@
 class Shale < Formula
   desc "Agent PR evidence — intent capture and session evidence rendered on pull requests"
   homepage "https://github.com/provasign/shale"
-  version "0.2.9"
+  version "0.2.10"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/provasign/shale/releases/download/v0.2.9/shale_darwin_amd64.tar.gz"
-      sha256 "3269815de8a1e996d316b896fe958fd543905c33fc7e50dd0e55a56f0aef904f"
+      url "https://github.com/provasign/shale/releases/download/v0.2.10/shale_darwin_amd64.tar.gz"
+      sha256 "ef750876528c2df43891945995d5c2473bded65e0686ac6c5d0d71163c4ba07b"
 
       define_method(:install) do
         bin.install "shale"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/provasign/shale/releases/download/v0.2.9/shale_darwin_arm64.tar.gz"
-      sha256 "a4b8a1a349a7c08da8793e81cb6f47757b3a378a3def790948f750f3d27003c9"
+      url "https://github.com/provasign/shale/releases/download/v0.2.10/shale_darwin_arm64.tar.gz"
+      sha256 "63d47a48bff3b41bd02d550e6f5a24fbd148140074c61a0c6ede13cc248ade84"
 
       define_method(:install) do
         bin.install "shale"
@@ -29,15 +29,15 @@ class Shale < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/provasign/shale/releases/download/v0.2.9/shale_linux_amd64.tar.gz"
-      sha256 "70a09c07b7859e8ead79074c229e094782a0d224faecaca2b3402c078ae7fe7d"
+      url "https://github.com/provasign/shale/releases/download/v0.2.10/shale_linux_amd64.tar.gz"
+      sha256 "328ee975f196c65ff8d0b58feb98364eec85a1624d028d159d840484685c675c"
       define_method(:install) do
         bin.install "shale"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/provasign/shale/releases/download/v0.2.9/shale_linux_arm64.tar.gz"
-      sha256 "3e99d2c57f4dff95d1cb20bd1bec54208859a5491447f178cca2c70e548d018a"
+      url "https://github.com/provasign/shale/releases/download/v0.2.10/shale_linux_arm64.tar.gz"
+      sha256 "e35160a7d6ffc2cf8d5da16ec37e67cb9dcd4d4e3537e6d302f683ae9b5d5f05"
       define_method(:install) do
         bin.install "shale"
       end
