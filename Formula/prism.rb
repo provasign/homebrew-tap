@@ -13,7 +13,7 @@ class Prism < Formula
       sha256 "4353e827634b2c5d40dc13a4ddeae4845beec62c772c7d4829db54a736938e6b"
 
       define_method(:install) do
-        bin.install "prism-v2.2.0-darwin-amd64" => "prism"
+        bin.install "prism-v2.3.0-darwin-amd64" => "prism"
       end
     end
     if Hardware::CPU.arm?
@@ -21,7 +21,7 @@ class Prism < Formula
       sha256 "13b592d2754802811ba7d9ab973de2f31ea19e133d073ff5c7ca67c32d2d9908"
 
       define_method(:install) do
-        bin.install "prism-v2.2.0-darwin-arm64" => "prism"
+        bin.install "prism-v2.3.0-darwin-arm64" => "prism"
       end
     end
   end
@@ -32,7 +32,7 @@ class Prism < Formula
       sha256 "b865ff10b37eefc874d2cafb94f20b982e41f3a8fcc0be35c0f550bd46ae7f97"
 
       define_method(:install) do
-        bin.install "prism-v2.2.0-linux-amd64" => "prism"
+        bin.install "prism-v2.3.0-linux-amd64" => "prism"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
@@ -40,7 +40,7 @@ class Prism < Formula
       sha256 "e38e4ad009963edfa84294b5732645a025fddd7a98e31c5d9e7f61f6d28bcf1e"
 
       define_method(:install) do
-        bin.install "prism-v2.2.0-linux-arm64" => "prism"
+        bin.install "prism-v2.3.0-linux-arm64" => "prism"
       end
     end
   end
