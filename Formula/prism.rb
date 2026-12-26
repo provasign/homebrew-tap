@@ -4,43 +4,43 @@
 class Prism < Formula
   desc "Graph-ranked code context for AI coding agents — Grove engine embedded"
   homepage "https://github.com/provasign/prism"
-  version "2.23.0"
+  version "2.23.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/provasign/prism/releases/download/v2.23.0/prism-v2.23.0-darwin-amd64"
-      sha256 "28c6af51a4d86dd82a9478842d98072912e253c8a84fccfdcec1d69d0957987c"
+      url "https://github.com/provasign/prism/releases/download/v2.23.1/prism-v2.23.1-darwin-amd64"
+      sha256 "d0d33d0169f93abdbef020d1e32aa861d4f7ae3120b557eb24dc8957d44a2846"
 
       define_method(:install) do
-        bin.install "prism-v2.23.0-darwin-amd64" => "prism"
+        bin.install "prism-v2.23.1-darwin-amd64" => "prism"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/provasign/prism/releases/download/v2.23.0/prism-v2.23.0-darwin-arm64"
-      sha256 "82d6b5fa7193504a1e6699ef7b42a82e1d33feaec4ee00456533f8c1bf1074b0"
+      url "https://github.com/provasign/prism/releases/download/v2.23.1/prism-v2.23.1-darwin-arm64"
+      sha256 "f0f71a0a7f82980c8e86768ccd76fdeacd69b6d1c187e2f87ad808761714d1e1"
 
       define_method(:install) do
-        bin.install "prism-v2.23.0-darwin-arm64" => "prism"
+        bin.install "prism-v2.23.1-darwin-arm64" => "prism"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/provasign/prism/releases/download/v2.23.0/prism-v2.23.0-linux-amd64"
-      sha256 "6c6f42b56d15b617bcafb1f02d5cf986861322a2340b1937e445a65d6430ff90"
+      url "https://github.com/provasign/prism/releases/download/v2.23.1/prism-v2.23.1-linux-amd64"
+      sha256 "e5526979acb62c1bf81810da441cb032d1db1502a2e75aa2ecdf7ba46c6ccbe9"
 
       define_method(:install) do
-        bin.install "prism-v2.23.0-linux-amd64" => "prism"
+        bin.install "prism-v2.23.1-linux-amd64" => "prism"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/provasign/prism/releases/download/v2.23.0/prism-v2.23.0-linux-arm64"
-      sha256 "7f2307bbf4c2da56fedd4a19aefdc7a3b21e0e55fa5d5da9b2862cbbaa81f653"
+      url "https://github.com/provasign/prism/releases/download/v2.23.1/prism-v2.23.1-linux-arm64"
+      sha256 "d3ea62c2a3f07ed34f7df308fc65561b5c61920655b618b94732d1ea99873bda"
 
       define_method(:install) do
-        bin.install "prism-v2.23.0-linux-arm64" => "prism"
+        bin.install "prism-v2.23.1-linux-arm64" => "prism"
       end
     end
   end
